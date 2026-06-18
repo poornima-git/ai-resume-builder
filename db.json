@@ -1,0 +1,56 @@
+{
+  "resumes": [
+    {
+      "fullname": "dwhdw",
+      "location": "dwhdw",
+      "jobtitle": "Data Scientist",
+      "email": "fhj",
+      "contact": "vcbn",
+      "linkedin": "vbn",
+      "github": "bnm",
+      "degree": "gh",
+      "college": "ghj",
+      "passout": "gh",
+      "skills": [
+        "Data Visualization",
+        "Pandas",
+        "NumPy",
+        "Deep Learning",
+        "Model Evaluation",
+        "Data Wrangling",
+        "SQL",
+        "html"
+      ],
+      "summary": "with expertise in machine learning, statistical analysis, and predictive modeling. Skilled in transforming large datasets into actionable insights.",
+      "id": "BTO2tEppe2E"
+    },
+    {
+      "fullname": "poornima",
+      "location": "palakkad",
+      "jobtitle": "Backend Developer",
+      "email": "poornimaviswanathan2002@gmail.com",
+      "contact": "1234567890",
+      "linkedin": "link",
+      "github": "link",
+      "degree": "bca",
+      "college": "calicut",
+      "passout": "2023",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "REST API Development",
+        "Database Design",
+        "MongoDB",
+        "SQL",
+        "Authentication & Authorization",
+        "Server Security",
+        "API Integration",
+        "Git"
+      ],
+      "summary": "Backend developer experienced in building secure and scalable server-side applications. Skilled in REST API development, database management, and ensuring application performance and reliability.",
+      "id": "VB14-NkInLo"
+    }
+  ],
+  "downloads": [],
+  "$schema": ["./node_modules/json-server/schema.json"]
+}
